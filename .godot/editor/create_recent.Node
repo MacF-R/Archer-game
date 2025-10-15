@@ -1,0 +1,14 @@
+AudioStreamPlayer2D
+Button
+Control
+MenuBar
+Label
+Area2D
+Timer
+CollisionShape2D
+AnimatedSprite2D
+CharacterBody2D
+Node2D
+Marker2D
+TextureProgressBar
+CanvasLayer

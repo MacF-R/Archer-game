@@ -1,0 +1,6 @@
+res://prefabs/game.tscn
+res://prefabs/player.tscn
+res://prefabs/arrow.tscn
+res://parallax_background.tscn
+res://prefabs/slime_enemy.tscn
+res://prefabs/Slime boss.tscn
